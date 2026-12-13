@@ -62,6 +62,10 @@ flowchart LR
     TESTS -.-> AN
 ```
 
+![Dashboard overview](assets/dashboard/01_overview.png)
+
+The seven dashboard pages are shown in [docs/dashboard.md](docs/dashboard.md).
+
 Highlights:
 - **Reliable by design:** immutable raw layer, "latest load wins" deduplication, provisional-data flags and a rolling re-settlement window, because the market operator revises recent days.
 - **Tested:** 93 data checks on every run (uniqueness, relationships, accepted values, ranges, freshness).
